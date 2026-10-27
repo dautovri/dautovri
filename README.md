@@ -19,3 +19,5 @@ Responsible disclosure of vulnerabilities acknowledged by **Apple**:
 - 🔒 **[CVE-2026-64736](https://cve.org/CVERecord?id=CVE-2026-64736)**
 - 🔒 **[CVE-2026-64691](https://cve.org/CVERecord?id=CVE-2026-64691)**
 - 🔒 **[CVE-2026-84607](https://cve.org/CVERecord?id=CVE-2026-84607)**
+- 🔒 **[CVE-2026-112536](https://cve.org/CVERecord?id=CVE-2026-112536)**
+- 🔒 **[CVE-2026-112525](https://cve.org/CVERecord?id=CVE-2026-112525)**
