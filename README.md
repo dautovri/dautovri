@@ -11,7 +11,7 @@ Hi, my name is Ruslan Dautov and I'm SRE at ZEDEDA
 
 📑 **Papers** : [Google Scholar](https://scholar.google.com/citations?user=BbHgeogAAAAJ&hl=en)
 
-Responsible disclosure of vulnerabilities acknowledged by **Apple**:
+Responsible disclosure of vulnerabilities acknowledged by  **Apple**:
 
 - 🔒 **[CVE-2026-28983](https://cve.org/CVERecord?id=CVE-2026-28983)**
 - 🔒 **[CVE-2026-43739](https://cve.org/CVERecord?id=CVE-2026-43739)**
